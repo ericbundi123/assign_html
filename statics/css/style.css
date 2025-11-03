@@ -1,0 +1,52 @@
+h3{
+    color: blue;
+}
+button:hover{
+    background-color: blue;
+    color: white;
+}
+button{
+    text-decoration: blue;
+}
+.main{
+    display: flex;
+}
+ul{
+    background-color: green;
+    overflow: hidden;
+    justify-content: center;
+
+}
+l{
+    float: left;
+}
+l a{
+    display: flex;
+    padding: 10px;
+    text-decoration: none;
+    color: bisque;
+    font-family: "Arial Black";
+    font-size: 12px;
+}
+l a:hover{
+    background-color: blue;
+}
+.floating-buttons{
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+l button{
+    background-color: blue;
+    padding: 8px;
+    border: 8px;
+    color: white;
+
+}
+l button:hover{
+    background-color: darkred;
+}
